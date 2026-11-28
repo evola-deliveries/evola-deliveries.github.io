@@ -5,18 +5,18 @@
     "main.js.map": "/static/js/main.8e9c68e3.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.a2055f54.js",
     "runtime-main.js.map": "/static/js/runtime-main.a2055f54.js.map",
-    "static/js/2.d1afdb06.chunk.js": "/static/js/2.d1afdb06.chunk.js",
-    "static/js/2.d1afdb06.chunk.js.map": "/static/js/2.d1afdb06.chunk.js.map",
+    "static/js/2.dcec08c4.chunk.js": "/static/js/2.dcec08c4.chunk.js",
+    "static/js/2.dcec08c4.chunk.js.map": "/static/js/2.dcec08c4.chunk.js.map",
     "static/js/3.d4abb092.chunk.js": "/static/js/3.d4abb092.chunk.js",
     "static/js/3.d4abb092.chunk.js.map": "/static/js/3.d4abb092.chunk.js.map",
     "index.html": "/index.html",
     "static/css/main.d7eedd5c.chunk.css.map": "/static/css/main.d7eedd5c.chunk.css.map",
-    "static/js/2.d1afdb06.chunk.js.LICENSE.txt": "/static/js/2.d1afdb06.chunk.js.LICENSE.txt",
+    "static/js/2.dcec08c4.chunk.js.LICENSE.txt": "/static/js/2.dcec08c4.chunk.js.LICENSE.txt",
     "static/media/not-found.4861ae77.svg": "/static/media/not-found.4861ae77.svg"
   },
   "entrypoints": [
     "static/js/runtime-main.a2055f54.js",
-    "static/js/2.d1afdb06.chunk.js",
+    "static/js/2.dcec08c4.chunk.js",
     "static/css/main.d7eedd5c.chunk.css",
     "static/js/main.8e9c68e3.chunk.js"
   ]
